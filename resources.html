@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Tools Guide - แหล่งข้อมูล</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <style>
+        .resource-card {
+            transition: transform 0.3s ease;
+            height: 100%;
+        }
+        .resource-card:hover {
+            transform: translateY(-5px);
+        }
+        .category-badge {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation (เหมือนทุกหน้า) -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="bi bi-cpu"></i> AI Tools Guide
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">หน้าแรก</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="tools.html">เครื่องมือ AI</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="tutorial.html">บทเรียน</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="examples.html">ตัวอย่าง</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="resources.html">แหล่งข้อมูล</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="bg-success text-white py-5">
+        <div class="container">
+            <h1 class="display-5 fw-bold">แหล่งข้อมูล</h1>
+            <p class="lead">แหล่งข้อมูลเพิ่มเติมสำหรับการเรียนรู้และพัฒนาเกี่ยวกับ AI</p>
+        </div>
+    </section>
+
+    <!-- Resources Section -->
+    <section class="py-5">
+        <div class="container">
+            <!-- Filter Buttons -->
+            <div class="d-flex flex-wrap justify-content-center gap-2 mb-5">
+                <button class="btn btn-outline-primary active">ทั้งหมด</button>
+                <button class="btn btn-outline-primary">บทความ</button>
+                <button class="btn btn-outline-primary">วิดีโอ</button>
+                <button class="btn btn-outline-primary">คอร์สเรียน</button>
+                <button class="btn btn-outline-primary">เครื่องมือ</button>
+                <button class="btn btn-outline-primary">ชุมชน</button>
+            </div>
+            
+            <!-- Featured Resource -->
+            <div class="card mb-5 bg-light border-0">
+                <div class="row g-0">
+                    <div class="col-md-4">
+                        <img src="https://via.placeholder.com/400x300" class="img-fluid rounded-start h-100 object-fit-cover" alt="Featured Resource">
+                    </div>
+                    <div class="col-md-8">
+                        <div class="card-body">
+                            <span class="badge bg-success mb-2">แนะนำ</span>
+                            <h3 class="card-title">คู่มือเขียน Prompt อย่างมีประสิทธิภาพ</h3>
+                            <p class="card-text">คู่มือฉบับสมบูรณ์สำหรับการเขียน prompt ที่ได้ผลลัพธ์ดีที่สุดจากเครื่องมือ AI ต่างๆ รวมเทคนิคและตัวอย่างมากมาย</p>
+                            <div class="d-flex align-items-center">
+                                <span class="badge bg-info text-dark me-2">PDF</span>
+                                <span class="badge bg-warning text-dark me-2">48 หน้า</span>
+                                <span class="badge bg-success">ฟรี</span>
+                            </div>
+                            <a href="#" class="btn btn-success mt-3">ดาวน์โหลดเลย</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Resources Grid -->
+            <h3 class="mb-4">แหล่งข้อมูลยอดนิยม</h3>
+            <div class="row g-4">
+                <!-- Resource 1 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card resource-card">
+                        <span class="category-badge badge bg-primary">บทความ</span>
+                        <img src="https://via.placeholder.com/400x200" class="card-img-top" alt="Resource Image">
+                        <div class="card-body">
+                            <h5 class="card-title">10 เทรนด์ AI ที่ควรรู้ในปี 2023</h5>
+                            <p class="card-text">บทความวิเคราะห์เทรนด์人工智能ที่น่าจับตามองและจะส่งImpact ต่ออุตสาหกรรมต่างๆ</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <small class="text-muted">โดย: AI Research Team</small>
+                                <a href="#" class="btn btn-sm btn-outline-primary">อ่านต่อ</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Resource 2 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card resource-card">
+                        <span class="category-badge badge bg-danger">วิดีโอ</span>
+                        <img src="https://via.placeholder.com/400x200" class="card-img-top" alt="Resource Image">
+                        <div class="card-body">
+                            <h5 class="card-title">วิดีโอสอนใช้ Stable Diffusion</h5>
+                            <p class="card-text">คอร์สวิดีโอแบบ step-by-step ในการติดตั้งและใช้งาน Stable Diffusion บนคอมพิวเตอร์ของคุณ</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <small class="text-muted">ระยะเวลา: 3 ชม.</small>
+                                <a href="#" class="btn btn-sm btn-outline-danger">ดูวิดีโอ</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Resource 3 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card resource-card">
+                        <span class="category-badge badge bg-warning text-dark">คอร์สเรียน</span>
+                        <img src="https://via.placeholder.com/400x200" class="card-img-top" alt="Resource Image">
+                        <div class="card-body">
+                            <h5 class="card-title">AI for Beginners: สร้างAIของคุณเอง</h5>
+                            <p class="card-text">คอร์สเรียนออนไลน์ที่สอนพื้นฐานการสร้างโมเดล AI อย่างง่าย ไม่需มีพื้นฐานมาก่อน</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <small class="text-muted">ระดับ: เริ่มต้น</small>
+                                <a href="#" class="btn btn-sm btn-outline-warning">ลงทะเบียน</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Resource 4 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card resource-card">
+                        <span class="category-badge badge bg-info text-dark">เครื่องมือ</span>
+                        <div class="card-body">
+                            <h5 class="card-title">AI Tools Directory</h5>
+                            <p class="card-text">รายชื่อเครื่องมือ AI กว่า 500+ เครื่องมือ categorised ตามประเภทการใช้งาน</p>
+                            <div class="d-flex justify-content-between align-items-center mt-3">
+                                <small class="text-muted">อัปเดต: สัปดาห์ละครั้ง</small>
+                                <a href="#" class="btn btn-sm btn-outline-info">เยี่ยมชม</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Resource 5 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card resource-card">
+                        <span class="category-badge badge bg-success">ชุมชน</span>
+                        <div class="card-body">
+                            <h5 class="card-title">AI Creators Thailand</h5>
+                            <p class="card-text">ชุมชน Discord สำหรับผู้สนใจAIในไทย พบปะแลกเปลี่ยนความรู้และถามตอบปัญหา</p>
+                            <div class="d-flex justify-content-between align-items-center mt-3">
+                                <small class="text-muted">สมาชิก: 2,500+</small>
+                                <a href="#" class="btn btn-sm btn-outline-success">เข้าร่วม</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Resource 6 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card resource-card">
+                        <span class="category-badge badge bg-primary">บทความ</span>
+                        <div class="card-body">
+                            <h5 class="card-title"> ethical Considerations in AI</h5>
+                            <p class="card-text">คู่มือเกี่ยวกับจริยธรรมและข้อควรพิจารณาเมื่อพัฒนาและใช้งานระบบAI</p>
+                            <div class="d-flex justify-content-between align-items-center mt-3">
+                                <small class="text-muted">อ่าน: 15 นาที</small>
+                                <a href="#" class="btn btn-sm btn-outline-primary">อ่านต่อ</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Newsletter Section -->
+            <div class="row justify-content-center mt-5">
+                <div class="col-lg-8">
+                    <div class="card bg-light border-0">
+                        <div class="card-body text-center py-5">
+                            <h3>รับข่าวสารล่าสุดเกี่ยวกับ AI</h3>
+                            <p class="lead">สมัครรับ newsletters เพื่อไม่พลาดアップเดตสำคัญและแหล่งข้อมูลใหม่ๆ</p>
+                            <form class="row g-3 justify-content-center">
+                                <div class="col-md-8">
+                                    <input type="email" class="form-control form-control-lg" placeholder="อีเมลของคุณ">
+                                </div>
+                                <div class="col-md-4">
+                                    <button type="submit" class="btn btn-primary btn-lg w-100">สมัครเลย</button>
+                                </div>
+                                <div class="col-12">
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="checkbox" id="newsletterConsent">
+                                        <label class="form-check-label small" for="newsletterConsent">
+                                            ฉันยินยอมรับการส่งข้อมูลและอัปเดตเกี่ยวกับ AI Tools Guide
+                                        </label>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- FAQ Section -->
+            <h3 class="mt-5 mb-4">คำถามที่พบบ่อย</h3>
+            <div class="accordion" id="resourcesFAQ">
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                            ฉันควรเริ่มต้นเรียนรู้ AI จาก哪里?
+                        </button>
+                    </h2>
+                    <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#resourcesFAQ">
+                        <div class="accordion-body">
+                            สำหรับผู้เริ่มต้น เราขอแนะนำเริ่มจากบทเรียนพื้นฐานในส่วน <a href="tutorial.html">บทเรียน</a> ของเรา 
+                            ซึ่งออกแบบมาเพื่อผู้ที่ไม่มีพื้นฐานมาก่อน หลังจากนั้น可以ลองใช้งานเครื่องมือต่างๆ 
+                            และศึกษาเพิ่มเติมจากแหล่งข้อมูลที่เราแนะนำ
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                            เครื่องมือ AI ใดที่เหมาะกับผู้เริ่มต้น?
+                        </button>
+                    </h2>
+                    <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#resourcesFAQ">
+                        <div class="accordion-body">
+                            ChatGPT และ Google Bard เป็นเครื่องมือที่เหมาะกับผู้เริ่มต้นมากที่สุดเนื่องจากใช้งานง่าย 
+                            และมีอินเทอร์เฟซที่เป็นมิตร นอกจากนี้ DALL-E 也เหมาะสำหรับผู้ที่ต้องการสร้างภาพจากข้อความ 
+                            โดยไม่需มีทักษะพิเศษ
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                            ฉันสามารถนำเสนอผลงานของตัวเองได้อย่างไร?
+                        </button>
+                    </h2>
+                    <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#resourcesFAQ">
+                        <div class="accordion-body">
+                            คุณสามารถส่งผลงานของคุณได้ผ่านหน้า <a href="examples.html">ตัวอย่าง</a> 
+                            โดยคลิกที่ปุ่ม "ส่งตัวอย่างของคุณ" และ填写แบบฟอร์มการส่งผลงาน 
+                            ทีมงานของเราจะตรวจสอบและเผยแพร่ผลงานที่น่าสนใจให้ชุมชนได้ชมต่อไป
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer (เหมือนทุกหน้า) -->
+    <footer class="mt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h5>AI Tools Guide</h5>
+                    <p>แหล่งเรียนรู้เกี่ยวกับเครื่องมือปัญญาประดิษฐ์และการใช้งาน</p>
+                </div>
+                <div class="col-md-2 mb-4">
+                    <h5>เมนู</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" class="text-decoration-none">หน้าแรก</a></li>
+                        <li><a href="tools.html" class="text-decoration-none">เครื่องมือ AI</a></li>
+                        <li><a href="tutorial.html" class="text-decoration-none">บทเรียน</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-2 mb-4">
+                    <h5>ลิงก์อื่นๆ</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="examples.html" class="text-decoration-none">ตัวอย่าง</a></li>
+                        <li><a href="resources.html" class="text-decoration-none">แหล่งข้อมูล</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>ติดตามเรา</h5>
+                    <div class="d-flex gap-3">
+                        <a href="#" class="text-dark"><i class="bi bi-facebook fs-4"></i></a>
+                        <a href="#" class="text-dark"><i class="bi bi-twitter fs-4"></i></a>
+                        <a href="#" class="text-dark"><i class="bi bi-youtube fs-4"></i></a>
+                        <a href="#" class="text-dark"><i class="bi bi-github fs-4"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr>
+            <div class="text-center">
+                <p class="mb-0">&copy; 2023 AI Tools Guide. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Tools Guide - เครื่องมือ AI</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <style>
+        .category-filter {
+            background-color: #f8f9fa;
+            border-radius: 10px;
+            padding: 20px;
+        }
+        .tool-card {
+            transition: transform 0.3s ease;
+        }
+        .tool-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+        .badge-category {
+            font-size: 0.8rem;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation (เหมือนทุกหน้า) -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="bi bi-cpu"></i> AI Tools Guide
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">หน้าแรก</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="tools.html">เครื่องมือ AI</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="tutorial.html">บทเรียน</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="examples.html">ตัวอย่าง</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="resources.html">แหล่งข้อมูล</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="bg-primary text-white py-5">
+        <div class="container">
+            <h1 class="display-5 fw-bold">เครื่องมือ AI</h1>
+            <p class="lead">ค้นหาและเรียนรู้เกี่ยวกับเครื่องมือปัญญาประดิษฐ์ต่างๆ</p>
+        </div>
+    </section>
+
+    <!-- Tools Section -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row">
+                <!-- Filter Sidebar -->
+                <div class="col-lg-3 mb-4">
+                    <div class="category-filter sticky-top" style="top: 90px;">
+                        <h5>หมวดหมู่</h5>
+                        <div class="form-check mb-2">
+                            <input class="form-check-input" type="checkbox" id="all-categories" checked>
+                            <label class="form-check-label" for="all-categories">ทั้งหมด</label>
+                        </div>
+                        <div class="form-check mb-2">
+                            <input class="form-check-input category-filter" type="checkbox" id="text-generation">
+                            <label class="form-check-label" for="text-generation">สร้างข้อความ</label>
+                        </div>
+                        <div class="form-check mb-2">
+                            <input class="form-check-input category-filter" type="checkbox" id="image-generation">
+                            <label class="form-check-label" for="image-generation">สร้างภาพ</label>
+                        </div>
+                        <div class="form-check mb-2">
+                            <input class="form-check-input category-filter" type="checkbox" id="code-assistance">
+                            <label class="form-check-label" for="code-assistance">ช่วยเขียนโค้ด</label>
+                        </div>
+                        <div class="form-check mb-2">
+                            <input class="form-check-input category-filter" type="checkbox" id="audio-processing">
+                            <label class="form-check-label" for="audio-processing">ประมวลผลเสียง</label>
+                        </div>
+                        
+                        <h5 class="mt-4">ระดับความยาก</h5>
+                        <div class="form-check mb-2">
+                            <input class="form-check-input" type="checkbox" id="beginner">
+                            <label class="form-check-label" for="beginner">เริ่มต้น</label>
+                        </div>
+                        <div class="form-check mb-2">
+                            <input class="form-check-input" type="checkbox" id="intermediate">
+                            <label class="form-check-label" for="intermediate">ปานกลาง</label>
+                        </div>
+                        <div class="form-check mb-2">
+                            <input class="form-check-input" type="checkbox" id="advanced">
+                            <label class="form-check-label" for="advanced">ขั้นสูง</label>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Tools List -->
+                <div class="col-lg-9">
+                    <div class="d-flex justify-content-between align-items-center mb-4">
+                        <h4>เครื่องมือทั้งหมด</h4>
+                        <div class="d-flex">
+                            <input type="text" class="form-control me-2" placeholder="ค้นหาเครื่องมือ...">
+                            <select class="form-select" style="width: auto;">
+                                <option>เรียงตามความนิยม</option>
+                                <option>เรียงตามชื่อ</option>
+                                <option>เรียงตามความใหม่</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div class="row g-4">
+                        <!-- Tool Card 1 -->
+                        <div class="col-md-6 col-lg-4">
+                            <div class="card h-100 tool-card">
+                                <img src="https://via.placeholder.com/300x200" class="card-img-top" alt="ChatGPT">
+                                <div class="card-body">
+                                    <div class="d-flex justify-content-between align-items-center mb-2">
+                                        <h5 class="card-title mb-0">ChatGPT</h5>
+                                        <span class="badge bg-primary badge-category">สร้างข้อความ</span>
+                                    </div>
+                                    <p class="card-text">แชทบอทอัจฉริยะจาก OpenAI ที่สามารถตอบคำถามและสนทนาในหลากหลายหัวข้อ</p>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <span class="badge bg-success">เริ่มต้น</span>
+                                        <small class="text-muted">ฟรี/มีแผนเสียเงิน</small>
+                                    </div>
+                                </div>
+                                <div class="card-footer bg-white">
+                                    <a href="#" class="btn btn-outline-primary w-100">ดูรายละเอียด</a>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Tool Card 2 -->
+                        <div class="col-md-6 col-lg-4">
+                            <div class="card h-100 tool-card">
+                                <img src="https://via.placeholder.com/300x200" class="card-img-top" alt="Midjourney">
+                                <div class="card-body">
+                                    <div class="d-flex justify-content-between align-items-center mb-2">
+                                        <h5 class="card-title mb-0">Midjourney</h5>
+                                        <span class="badge bg-warning text-dark badge-category">สร้างภาพ</span>
+                                    </div>
+                                    <p class="card-text">สร้างภาพศิลปะและภาพประกอบจากข้อความ描述 ผ่าน Discord bot</p>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <span class="badge bg-info text-dark">ปานกลาง</span>
+                                        <small class="text-muted">มีแผนเสียเงิน</small>
+                                    </div>
+                                </div>
+                                <div class="card-footer bg-white">
+                                    <a href="#" class="btn btn-outline-primary w-100">ดูรายละเอียด</a>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Tool Card 3 -->
+                        <div class="col-md-6 col-lg-4">
+                            <div class="card h-100 tool-card">
+                                <img src="https://via.placeholder.com/300x200" class="card-img-top" alt="GitHub Copilot">
+                                <div class="card-body">
+                                    <div class="d-flex justify-content-between align-items-center mb-2">
+                                        <h5 class="card-title mb-0">GitHub Copilot</h5>
+                                        <span class="badge bg-danger badge-category">ช่วยเขียนโค้ด</span>
+                                    </div>
+                                    <p class="card-text">ผู้ช่วยเขียนโค้ด AI จาก GitHub และ OpenAI ที่แนะนำโค้ดขณะที่คุณพิมพ์</p>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <span class="badge bg-success">เริ่มต้น</span>
+                                        <small class="text-muted">มีแผนเสียเงิน</small>
+                                    </div>
+                                </div>
+                                <div class="card-footer bg-white">
+                                    <a href="#" class="btn btn-outline-primary w-100">ดูรายละเอียด</a>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Tool Card 4 -->
+                        <div class="col-md-6 col-lg-4">
+                            <div class="card h-100 tool-card">
+                                <img src="https://via.placeholder.com/300x200" class="card-img-top" alt="DALL-E">
+                                <div class="card-body">
+                                    <div class="d-flex justify-content-between align-items-center mb-2">
+                                        <h5 class="card-title mb-0">DALL-E</h5>
+                                        <span class="badge bg-warning text-dark badge-category">สร้างภาพ</span>
+                                    </div>
+                                    <p class="card-text">สร้างภาพ realistic และศิลปะจากข้อความ描述 โดย OpenAI</p>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <span class="badge bg-success">เริ่มต้น</span>
+                                        <small class="text-muted">ฟรี/มีแผนเสียเงิน</small>
+                                    </div>
+                                </div>
+                                <div class="card-footer bg-white">
+                                    <a href="#" class="btn btn-outline-primary w-100">ดูรายละเอียด</a>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Tool Card 5 -->
+                        <div class="col-md-6 col-lg-4">
+                            <div class="card h-100 tool-card">
+                                <img src="https://via.placeholder.com/300x200" class="card-img-top" alt="Google Bard">
+                                <div class="card-body">
+                                    <div class="d-flex justify-content-between align-items-center mb-2">
+                                        <h5 class="card-title mb-0">Google Bard</h5>
+                                        <span class="badge bg-primary badge-category">สร้างข้อความ</span>
+                                    </div>
+                                    <p class="card-text">แชทบอทจาก Google ที่ใช้เทคโนโลยี LaMDA ในการสนทนาและตอบคำถาม</p>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <span class="badge bg-success">เริ่มต้น</span>
+                                        <small class="text-muted">ฟรี</small>
+                                    </div>
+                                </div>
+                                <div class="card-footer bg-white">
+                                    <a href="#" class="btn btn-outline-primary w-100">ดูรายละเอียด</a>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Tool Card 6 -->
+                        <div class="col-md-6 col-lg-4">
+                            <div class="card h-100 tool-card">
+                                <img src="https://via.placeholder.com/300x200" class="card-img-top" alt="Stable Diffusion">
+                                <div class="card-body">
+                                    <div class="d-flex justify-content-between align-items-center mb-2">
+                                        <h5 class="card-title mb-0">Stable Diffusion</h5>
+                                        <span class="badge bg-warning text-dark badge-category">สร้างภาพ</span>
+                                    </div>
+                                    <p class="card-text">โมเดลสร้างภาพโอเพนซอร์สที่สามารถติดตั้งและใช้งานบนคอมพิวเตอร์ส่วนตัวได้</p>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <span class="badge bg-danger">ขั้นสูง</span>
+                                        <small class="text-muted">ฟรี</small>
+                                    </div>
+                                </div>
+                                <div class="card-footer bg-white">
+                                    <a href="#" class="btn btn-outline-primary w-100">ดูรายละเอียด</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Pagination -->
+                    <nav class="mt-5">
+                        <ul class="pagination justify-content-center">
+                            <li class="page-item disabled">
+                                <a class="page-link" href="#">ก่อนหน้า</a>
+                            </li>
+                            <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                            <li class="page-item"><a class="page-link" href="#">2</a></li>
+                            <li class="page-item"><a class="page-link" href="#">3</a></li>
+                            <li class="page-item">
+                                <a class="page-link" href="#">ถัดไป</a>
+                            </li>
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer (เหมือนทุกหน้า) -->
+    <footer class="mt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h5>AI Tools Guide</h5>
+                    <p>แหล่งเรียนรู้เกี่ยวกับเครื่องมือปัญญาประดิษฐ์และการใช้งาน</p>
+                </div>
+                <div class="col-md-2 mb-4">
+                    <h5>เมนู</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" class="text-decoration-none">หน้าแรก</a></li>
+                        <li><a href="tools.html" class="text-decoration-none">เครื่องมือ AI</a></li>
+                        <li><a href="tutorial.html" class="text-decoration-none">บทเรียน</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-2 mb-4">
+                    <h5>ลิงก์อื่นๆ</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="examples.html" class="text-decoration-none">ตัวอย่าง</a></li>
+                        <li><a href="resources.html" class="text-decoration-none">แหล่งข้อมูล</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>ติดตามเรา</h5>
+                    <div class="d-flex gap-3">
+                        <a href="#" class="text-dark"><i class="bi bi-facebook fs-4"></i></a>
+                        <a href="#" class="text-dark"><i class="bi bi-twitter fs-4"></i></a>
+                        <a href="#" class="text-dark"><i class="bi bi-youtube fs-4"></i></a>
+                        <a href="#" class="text-dark"><i class="bi bi-github fs-4"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr>
+            <div class="text-center">
+                <p class="mb-0">&copy; 2023 AI Tools Guide. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
